@@ -5,5 +5,4 @@ def get_numbers_ticket(min_val, max_val, quantity):
         return []
     return sorted(random.sample(range(min_val, max_val + 1), quantity))
 
-# Приклад
-print(get_numbers_ticket(1, 49, 6))
+print("Ваші лотерейні числа:", get_numbers_ticket(1, 49, 6))
