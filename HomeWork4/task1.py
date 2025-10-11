@@ -11,4 +11,4 @@ def get_days_from_today(date_str):
         return None
 example_date = "2025-10-09"
 days = get_days_from_today(example_date)
-print(f"Від сьогодні до {example_date} пройшло {days} днів")
+print(f"Від {example_date} до сьогодні пройшло {days} дні")
